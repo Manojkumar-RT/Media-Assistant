@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+pydantic
+pypdf
+pymupdf
+pillow
+pytesseract
+sentence-transformers
+faiss-cpu
+groq
+youtube-transcript-api
+yt-dlp
+openai-whisper
+python-dotenv
