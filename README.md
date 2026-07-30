@@ -41,39 +41,7 @@ Chat Management
   Multiple chat threads
   Rename and delete conversations
   Persistent storage usi
-System Architecture
-                    User
-                      │
-                      ▼
-           Frontend (HTML/CSS/JS)
-                      │
-              REST API Requests
-                      │
-                      ▼
-               FastAPI Backend
-                      │
-      ┌───────────────┼────────────────┐
-      │               │                │
-      ▼               ▼                ▼
- PDF Processing   Video Processing   YouTube Processing
-      │               │                │
-      ▼               ▼                ▼
- OCR + Text      Whisper STT      Transcript API
- Extraction      Transcription     + yt-dlp
-      │               │                │
-      └───────────────┼────────────────┘
-                      ▼
-             Text Chunking
-                      ▼
- Sentence Transformers Embeddings
-                      ▼
-            FAISS Vector Store
-                      ▼
-         Relevant Context Retrieval
-                      ▼
-              Groq LLM (Llama 3)
-                      ▼
-           Streaming AI Response
+
 
 #Tech Stack
 Frontend
