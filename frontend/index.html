@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Media Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">AI Assistant</div>
+
+            <button id="newThreadBtn" class="primary-btn full">
+                + New Chat
+            </button>
+
+            <input id="historySearch" class="search-box-side" placeholder="Search history..." />
+
+            <div id="historyList" class="history-list"></div>
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <!-- Home -->
+            <section id="homeScreen" class="home-screen">
+                <h1>Where knowledge begins</h1>
+
+                <div class="composer composer-home">
+
+                    <textarea id="query" placeholder="Ask anything, paste YouTube link, or upload files..."></textarea>
+
+                    <div class="composer-actions">
+                        <label for="fileInput" class="tool-btn">📎</label>
+                        <input type="file" id="fileInput" hidden>
+
+                        <label for="videoInput" class="tool-btn">🎬</label>
+                        <input type="file" id="videoInput" accept="video/*" hidden>
+
+                        <button id="sendBtn" class="primary-btn">➜</button>
+                    </div>
+                </div>
+
+                <div class="chips">
+                    <span onclick="quickAsk('Summarize the uploaded file')">Summarize file</span>
+                    <span onclick="quickAsk('Explain transformers simply')">Explain transformers</span>
+                    <span onclick="quickAsk('What happened at 2:35?')">What happened at 2:35?</span>
+                </div>
+            </section>
+
+            <!-- Chat -->
+            <section id="chatScreen" class="chat-screen hidden">
+
+                <div class="top-tools">
+                    <button onclick="summarizeLast()" class="ghost-btn">Summarize Source</button>
+                    <button onclick="summarizeVideo()" class="ghost-btn">Summarize Video</button>
+                    <button onclick="exportChat()" class="ghost-btn">Export</button>
+                </div>
+
+                <div id="chat" class="chat"></div>
+
+                <div class="composer composer-chat">
+
+                    <label for="chatFileInput" class="tool-btn">📎</label>
+                    <input type="file" id="chatFileInput" hidden>
+
+                    <label for="chatVideoInput" class="tool-btn">🎬</label>
+                    <input type="file" id="chatVideoInput" accept="video/*" hidden>
+
+                    <textarea id="chatInput" placeholder="Message AI Assistant..."></textarea>
+
+                    <button id="chatSendBtn" class="primary-btn">➜</button>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,214 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    background: #f7f7f8;
+    color: #111827;
+}
+
+.hidden {
+    display: none;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 270px;
+    background: #ffffff;
+    border-right: 1px solid #e5e7eb;
+    padding: 16px;
+    overflow-y: auto;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.full {
+    width: 100%;
+}
+
+.search-box-side {
+    width: 100%;
+    margin: 12px 0;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.history-item {
+    padding: 10px;
+    border-radius: 10px;
+    background: #f9fafb;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
+}
+
+.thread-name {
+    flex: 1;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.thread-actions {
+    display: flex;
+    gap: 6px;
+}
+
+/* Buttons */
+button {
+    border: none;
+    cursor: pointer;
+}
+
+.primary-btn {
+    background: #10b981;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 14px;
+}
+
+.ghost-btn {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+
+.tool-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Home */
+.home-screen {
+    margin: auto;
+    width: min(760px, 90%);
+    text-align: center;
+}
+
+.home-screen h1 {
+    font-size: 44px;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.chips {
+    margin-top: 14px;
+}
+
+.chips span {
+    display: inline-block;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    border-radius: 999px;
+    margin: 4px;
+    cursor: pointer;
+}
+
+/* Chat */
+.chat-screen {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.top-tools {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    gap: 8px;
+    background: white;
+}
+
+.chat {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px;
+}
+
+.message {
+    max-width: 800px;
+    margin: 0 auto 18px auto;
+    padding: 14px 16px;
+    border-radius: 16px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.user {
+    background: #10b981;
+    color: white;
+}
+
+.bot {
+    background: white;
+    border: 1px solid #e5e7eb;
+}
+
+.citation {
+    color: #2563eb;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Composer */
+.composer {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 18px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.composer-home {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.composer-chat {
+    margin: 14px;
+}
+
+.composer textarea {
+    flex: 1;
+    border: none;
+    resize: none;
+    outline: none;
+    font-size: 15px;
+    min-height: 48px;
+    max-height: 180px;
+    background: transparent;
+}
+
+.composer-actions {
+    display: flex;
+    gap: 8px;
+}
